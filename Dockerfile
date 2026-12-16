@@ -10,4 +10,5 @@ RUN pip install --no-cache-dir -r requirements.txt
 
 COPY scraper.py cleaner.py uploader.py main.py ask.py ./
 
-CMD ["python", "main.py"]
+ENTRYPOINT ["python"]
+CMD ["main.py"]
