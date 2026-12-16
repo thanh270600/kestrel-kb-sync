@@ -16,10 +16,10 @@ def main():
     load_dotenv()
     limit = int(os.getenv("ARTICLE_LIMIT", "40"))
     store_display_name = os.getenv("GEMINI_STORE_DISPLAY_NAME", "kestrel-kb-store")
-    api_key = (os.getenv("GEMINI_API_KEY") or os.getenv("API_KEY") or "").strip()
+    api_key = (os.getenv("API_KEY") or os.getenv("API_KEY") or "").strip()
 
     if not api_key:
-        raise ValueError("Missing API key. Set GEMINI_API_KEY or API_KEY.")
+        raise ValueError("Missing API key. Set API_KEY or API_KEY.")
 
     pprint(f"[1/3] Fetching {limit} articles from Zendesk Help Center API...")
     raw_articles = fetch_articles(limit=limit)

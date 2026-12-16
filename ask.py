@@ -16,7 +16,7 @@ SYSTEM_PROMPT = """You are OptiBot, the customer-support bot for OptiSigns.com.
 
 def main():
     load_dotenv()
-    api_key = (os.getenv("GEMINI_API_KEY") or os.getenv("API_KEY") or "").strip()
+    api_key = (os.getenv("API_KEY") or "").strip()
     model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash")
     store_display_name = os.getenv("GEMINI_STORE_DISPLAY_NAME", "kestrel-kb-store")
 
