@@ -28,7 +28,7 @@ pytest -v                                         # Run unit tests (cleaner + de
 
 ```bash
 docker build -t kestrel-kb-sync .
-docker run --rm -e API_KEY="$GEMINI_API_KEY" kestrel-kb-sync main.py
+docker run --rm -e API_KEY="$API_KEY" kestrel-kb-sync main.py
 ```
 
 ## Daily Job & Logs

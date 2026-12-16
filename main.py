@@ -6,6 +6,11 @@ from pathlib import Path
 from dotenv import load_dotenv
 from pprint import pprint
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 from scraper import fetch_articles
 from cleaner import clean_and_save
 from uploader import sync_articles

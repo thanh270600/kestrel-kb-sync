@@ -34,6 +34,7 @@ def main():
         contents=question,
         config=types.GenerateContentConfig(
             system_instruction=SYSTEM_PROMPT,
+            thinking_config=types.ThinkingConfig(thinking_level=types.ThinkingLevel.MINIMAL),
             tools=[
                 types.Tool(
                     file_search=types.FileSearch(
